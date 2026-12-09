@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=ed039d2e-c026-4175-9e53-52bacec1a766
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إتمام الشراء — نُول</title>
+<meta name="description" content="أكمل بيانات التوصيل وطريقة الدفع.">
+<meta name="theme-color" content="#FBF7F0">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="نُول">
+<meta property="og:title" content="إتمام الشراء — نُول">
+<meta property="og:description" content="أكمل بيانات التوصيل وطريقة الدفع.">
+<meta property="og:image" content="assets/img/hero.jpg">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css?v=1">
+</head>
+<body data-page="checkout">
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<div class="demo-bar" role="note">
+  <div class="container"><strong>موقع تجريبي.</strong> نُول علامة تجارية افتراضية ولا تبيع منتجات حقيقية — عرض من تنفيذ
+  <a href="https://bluener-dotcom.github.io/bluener-technologies/portfolio.html">Bluener Technologies</a>.</div>
+</div>
+
+<header class="header">
+  <div class="container header__inner">
+    <a aria-label='نُول — الصفحة الرئيسية' class='brand' href='/'>
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="11" fill="#3D4A3A"/>
+        <g stroke="#F1E9DB" stroke-width="1.6" stroke-linecap="round">
+          <path d="M13 11v18"/><path d="M20 9v22"/><path d="M27 11v18"/>
+          <path d="M10 17h20"/><path d="M10 24h20"/>
+        </g>
+      </svg>
+      <span>نُول<small>NOOL</small></span>
+    </a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a aria-current='page' href='/shop'>المتجر</a>
+      <a href='/shop?cat=bedroom'>غرف النوم</a>
+      <a href='/shop?cat=bath'>الحمام</a>
+      <a href='/shop?cat=table'>السفرة والمطبخ</a>
+      <a href='/shop?cat=kids'>الأطفال</a>
+      <a href='/#story'>قصة نُول</a>
+    </nav>
+    <div class="header__actions">
+      <a aria-label='البحث في المتجر' class='icon-btn' href='/shop'>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      </a>
+      <button class="icon-btn" type="button" data-open-cart aria-label="السلة">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+      <button class="icon-btn burger" type="button" data-menu-toggle aria-label="القائمة" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" data-mnav aria-hidden="true">
+  <div class="mnav__head">
+    <span class="brand" style="font-size:1.25rem">نُول</span>
+    <button class="icon-btn" type="button" data-menu-close aria-label="إغلاق القائمة">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <nav aria-label="قائمة الهاتف">
+    <a href='/shop'>كل المنتجات</a>
+    <a href='/shop?cat=bedroom'>غرف النوم</a>
+    <a href='/shop?cat=bath'>الحمام</a>
+    <a href='/shop?cat=table'>السفرة والمطبخ</a>
+    <a href='/shop?cat=kids'>الأطفال</a>
+    <a href='/#story'>قصة نُول</a>
+    <a href='/policies'>الشحن والاستبدال</a>
+  </nav>
+  <a class='btn btn--block' href='/shop' style='margin-top:auto'>تصفّح المتجر</a>
+</div>
+
+<main id="main">
+
+<div class="container">
+  <div class="page-head">
+    <nav class="breadcrumb" aria-label="مسار التصفح">
+      <a href='/'>الرئيسية</a><span>/</span><a href='/cart'>السلة</a><span>/</span>
+      <span aria-current="page" style="opacity:.85;color:var(--ink-2)">إتمام الشراء</span>
+    </nav>
+    <h1>إتمام الشراء</h1>
+  </div>
+
+  <div data-checkout-wrap>
+    <div class="checkout-layout">
+      <form data-checkout novalidate>
+        <ol class="steps">
+          <li class="is-done"><b>1</b> السلة</li><li class="sep" aria-hidden="true"></li>
+          <li class="is-current"><b>2</b> البيانات والدفع</li><li class="sep" aria-hidden="true"></li>
+          <li><b>3</b> التأكيد</li>
+        </ol>
+
+        <div class="form-card">
+          <h3>بيانات التوصيل</h3>
+          <p class="form-card__sub">نحتاج اسمًا ورقم موبايل وعنوانًا واضحًا. لا نشارك بياناتك مع أي طرف آخر.</p>
+          <div class="form-grid">
+            <div class="field span-2">
+              <label for="f-name">الاسم بالكامل</label>
+              <input class="input" id="f-name" name="name" type="text" autocomplete="name" placeholder="مثال: سارة عبد الرحمن">
+              <span class="field__error"></span>
+            </div>
+            <div class="field">
+              <label for="f-phone">رقم الموبايل</label>
+              <input class="input" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" dir="ltr">
+              <span class="field__error"></span>
+            </div>
+            <div class="field">
+              <label for="f-gov">المحافظة</label>
+              <select class="select" id="f-gov" name="gov" data-gov>
+                <option value="">اختر المحافظة</option>
+              </select>
+              <span class="field__error"></span>
+            </div>
+            <div class="field">
+              <label for="f-city">المدينة أو المنطقة</label>
+              <input class="input" id="f-city" name="city" type="text" autocomplete="address-level2" placeholder="مثال: مدينة نصر">
+              <span class="field__error"></span>
+            </div>
+            <div class="field">
+              <label for="f-notes">ملاحظات للمندوب (اختياري)</label>
+              <input class="input" id="f-notes" name="notes" type="text" placeholder="مثال: اتصل قبل الوصول">
+              <span class="field__error"></span>
+            </div>
+            <div class="field span-2">
+              <label for="f-address">العنوان بالتفصيل</label>
+              <input class="input" id="f-address" name="address" type="text" autocomplete="street-address" placeholder="الشارع، رقم العمارة، الدور، الشقة">
+              <span class="field__error"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3>طريقة الدفع</h3>
+          <p class="form-card__sub">اختر طريقة واحدة. كلتاهما محاكاة داخل هذا العرض.</p>
+          <div class="pay-list">
+            <label class="pay">
+              <input type="radio" name="pay" value="cod" checked>
+              <div><b>الدفع عند الاستلام</b><span>تدفع نقدًا للمندوب عند التسليم. متاح في كل المحافظات.</span></div>
+            </label>
+            <label class="pay">
+              <input type="radio" name="pay" value="card">
+              <div><b>بطاقة بنكية <span class="pay__tag">تجريبي</span></b><span>في المتجر الحقيقي تُمرّر البطاقة إلى بوابة دفع مثل Paymob. هنا تُقبل البيانات ولا تُخصم أي مبالغ.</span></div>
+            </label>
+          </div>
+          <div class="card-fields" data-card-fields>
+            <div class="field span-2" style="grid-column:1/-1">
+              <label for="f-card">رقم البطاقة</label>
+              <input class="input" id="f-card" name="cardNumber" type="text" inputmode="numeric" placeholder="4242 4242 4242 4242" dir="ltr" autocomplete="off">
+              <span class="field__error"></span>
+            </div>
+            <div class="field">
+              <label for="f-exp">تاريخ الانتهاء</label>
+              <input class="input" id="f-exp" name="cardExp" type="text" inputmode="numeric" placeholder="MM/YY" dir="ltr" autocomplete="off">
+              <span class="field__error"></span>
+            </div>
+            <div class="field">
+              <label for="f-cvv">رمز التحقق</label>
+              <input class="input" id="f-cvv" name="cardCvv" type="text" inputmode="numeric" placeholder="123" dir="ltr" autocomplete="off">
+              <span class="field__error"></span>
+            </div>
+          </div>
+          <p class="demo-pay-note">تنبيه: الدفع في هذا الموقع محاكاة فقط. لا تُرسل بيانات البطاقة إلى أي جهة، ولا يُخصم أي مبلغ. لا تستخدم بطاقة حقيقية.</p>
+        </div>
+
+        <button class="btn btn--block" type="submit">تأكيد الطلب</button>
+        <p class="sum-note" style="text-align:center;margin-top:10px">بالضغط على تأكيد الطلب أنت توافق على <a href='/policies#returns' style='text-decoration:underline'>سياسة الاستبدال</a>.</p>
+      </form>
+
+      <aside class="summary">
+        <h3>ملخص الطلب</h3>
+        <div data-checkout-summary aria-live="polite"></div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div>
+        <a class='brand' href='/'>
+          <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+            <rect width="40" height="40" rx="11" fill="#F1E9DB"/>
+            <g stroke="#3D4A3A" stroke-width="1.6" stroke-linecap="round">
+              <path d="M13 11v18"/><path d="M20 9v22"/><path d="M27 11v18"/>
+              <path d="M10 17h20"/><path d="M10 24h20"/>
+            </g>
+          </svg>
+          <span>نُول<small>NOOL</small></span>
+        </a>
+        <p>منسوجات منزلية من القطن المصري طويل التيلة، تُنسج في المحلة الكبرى وتوصل إلى بابك.</p>
+        <p style="margin-top:12px;font-size:.8rem;color:#8E9387">هذا موقع عرض تجريبي، وليس متجرًا حقيقيًا.</p>
+      </div>
+      <div>
+        <h4>تسوّق</h4>
+        <ul>
+          <li><a href='/shop'>كل المنتجات</a></li>
+          <li><a href='/shop?cat=bedroom'>غرف النوم</a></li>
+          <li><a href='/shop?cat=bath'>الحمام</a></li>
+          <li><a href='/shop?cat=table'>السفرة والمطبخ</a></li>
+          <li><a href='/shop?cat=kids'>الأطفال</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>المساعدة</h4>
+        <ul>
+          <li><a href='/policies#shipping'>الشحن والتوصيل</a></li>
+          <li><a href='/policies#returns'>الاستبدال والاسترداد</a></li>
+          <li><a href='/policies#sizes'>دليل المقاسات</a></li>
+          <li><a href='/policies#care'>العناية بالقطعة</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <ul>
+          <li><a href="tel:01000000000" dir="ltr">0100 000 0000</a></li>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li>القاهرة، مصر</li>
+          <li>من السبت إلى الخميس، 10 ص — 6 م</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 نُول. جميع الحقوق محفوظة.</span>
+      <span>الأسعار بالجنيه المصري وتشمل ضريبة القيمة المضافة.</span>
+      <span>تصميم وتنفيذ <a href="https://bluener-dotcom.github.io/bluener-technologies/">Bluener Technologies</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="drawer-scrim" data-close-cart></div>
+<aside class="drawer" aria-hidden="true" aria-label="سلة الشراء">
+  <div class="drawer__head">
+    <h3>سلتك</h3>
+    <button class="icon-btn drawer__close" type="button" data-close-cart aria-label="إغلاق السلة">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="drawer__body"></div>
+  <div class="drawer__foot"></div>
+</aside>
+
+<div class="toast-wrap" aria-live="polite"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/pages.js"></script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="ed039d2e-c026-4175-9e53-52bacec1a766" data-app-host="app.netlify.com" data-account-tier="free"></script>
