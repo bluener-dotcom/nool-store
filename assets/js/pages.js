@@ -462,10 +462,10 @@
         '<a class="btn btn--ghost btn--sm" href="shop.html">تصفّح المتجر</a></div>';
       return;
     }
-    document.title = 'تم استلام طلبك ' + order.no + ' — نُول';
+    document.title = 'تم استلام طلبك التجريبي ' + order.no + ' — نُول';
     host.innerHTML = '' +
       '<div class="confirm__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>' +
-      '<h1>تم استلام طلبك</h1>' +
+      '<h1>تم استلام طلبك التجريبي</h1>' +
       '<p class="lead">شكرًا يا ' + esc(order.customer.name.split(' ')[0]) + '. هذه صفحة طلب تجريبية: لم يُرسَل أي تأكيد، ولم يتصل بك أحد، ولن يُشحن شيء. في متجر حقيقي كانت رسالة التأكيد ستصل على ' + esc(order.customer.phone) + '، ويتصل الفريق قبل الشحن.</p>' +
       '<div class="confirm__no">رقم الطلب <b>' + esc(order.no) + '</b></div>' +
       '<div class="timeline">' +
