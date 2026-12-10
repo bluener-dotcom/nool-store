@@ -619,3 +619,47 @@ h3 { font-size: clamp(1.15rem, 1rem + .6vw, 1.5rem); }
 .mnav nav { display: flex; flex-direction: column; padding-block: 10px; }
 .mnav nav a { font-family: var(--font-display); font-size: 1.35rem; padding-block: 12px; border-bottom: 1px solid var(--line); }
 @media (max-width: 900px) { .only-mobile { display: inline-flex; } }
+
+/* sample-data labels, attached to the figures themselves */
+.p-price .price::after,
+.sum-row--total b::after,
+.sticky-buy__info b::after {
+
+  content: "بيانات تجريبية";
+  display: inline-block;
+  margin-inline-start: 8px;
+  padding: 2px 8px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 10px;
+  line-height: 1.6;
+  font-weight: 600;
+  letter-spacing: .02em;
+  vertical-align: middle;
+  white-space: nowrap;
+  opacity: .7;
+}
+
+/* grid card prices carry the label too, not only the product page */
+.card .price::after {
+  content: "بيانات تجريبية";
+  display: inline-block;
+  margin-inline-start: 6px;
+  padding: 1px 7px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 9.5px;
+  font-weight: 600;
+  vertical-align: middle;
+  white-space: nowrap;
+  opacity: .7;
+}
+
+/* the demo notice stays on screen at every scroll position */
+.demo-bar {
+  position: sticky;
+  top: 0;
+  z-index: 70;
+  box-shadow: 0 6px 18px -14px rgba(20, 24, 18, .55);
+}
+.header { top: var(--demo-h, 0px); }

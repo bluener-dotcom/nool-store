@@ -466,7 +466,7 @@
     host.innerHTML = '' +
       '<div class="confirm__mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>' +
       '<h1>تم استلام طلبك</h1>' +
-      '<p class="lead">شكرًا يا ' + esc(order.customer.name.split(' ')[0]) + '. أرسلنا تأكيدًا على ' + esc(order.customer.phone) + '، وسيتصل بك فريقنا لتأكيد العنوان قبل الشحن.</p>' +
+      '<p class="lead">شكرًا يا ' + esc(order.customer.name.split(' ')[0]) + '. هذه صفحة طلب تجريبية: لم يُرسَل أي تأكيد، ولم يتصل بك أحد، ولن يُشحن شيء. في متجر حقيقي كانت رسالة التأكيد ستصل على ' + esc(order.customer.phone) + '، ويتصل الفريق قبل الشحن.</p>' +
       '<div class="confirm__no">رقم الطلب <b>' + esc(order.no) + '</b></div>' +
       '<div class="timeline">' +
         '<div class="tl is-done"><b>تم الاستلام</b>' + new Date(order.at).toLocaleDateString('ar-EG', { day: 'numeric', month: 'long' }) + '</div>' +
